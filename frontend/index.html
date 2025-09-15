@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mental Health Support Platform</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-brand">
+                <i class="fas fa-heart"></i>
+                <span>MindCare Platform</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#chat" class="nav-link">AI Support</a></li>
+                <li><a href="#resources" class="nav-link">Resources</a></li>
+                <li><a href="#appointments" class="nav-link">Book Appointment</a></li>
+                <li><a href="#community" class="nav-link">Peer Support</a></li>
+                <li><a href="#screening" class="nav-link">Mental Health Check</a></li>
+            </ul>
+            <div class="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <!-- Home Section -->
+        <section id="home" class="hero-section">
+            <div class="hero-content">
+                <h1>Welcome to Your Mental Health Support Platform</h1>
+                <p>A safe, confidential space for college students to access mental health resources, support, and professional guidance.</p>
+                <div class="hero-buttons">
+                    <button class="btn primary" onclick="startQuickAssessment()">Quick Mental Health Check</button>
+                    <button class="btn secondary" onclick="scrollToSection('chat')">Get Immediate Support</button>
+                </div>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-card">
+                    <h3>24/7</h3>
+                    <p>Available Support</p>
+                </div>
+                <div class="stat-card">
+                    <h3>100%</h3>
+                    <p>Confidential</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Free</h3>
+                    <p>All Services</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- AI Chat Section -->
+        <section id="chat" class="chat-section">
+            <h2>AI-Guided Support</h2>
+            <div class="chat-container">
+                <div class="chat-messages" id="chatMessages">
+                    <div class="message bot-message">
+                        <div class="message-content">
+                            <p>Hello! I'm your AI mental health assistant. I'm here to provide support and coping strategies. How are you feeling today?</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="chat-input-container">
+                    <input type="text" id="chatInput" placeholder="Type your message here..." />
+                    <button id="sendButton" class="chat-send-btn">
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Appointment Booking Section -->
+        <section id="appointments" class="appointment-section">
+            <h2>Book Confidential Appointment</h2>
+            <div class="appointment-container">
+                <form class="appointment-form" id="appointmentForm">
+                    <div class="form-group">
+                        <label for="appointmentType">Appointment Type</label>
+                        <select id="appointmentType" required>
+                            <option value="">Select appointment type</option>
+                            <option value="counseling">Individual Counseling</option>
+                            <option value="crisis">Crisis Intervention</option>
+                            <option value="group">Group Therapy</option>
+                            <option value="consultation">Mental Health Consultation</option>
+                        </select>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="preferredDate">Preferred Date</label>
+                            <input type="date" id="preferredDate" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="preferredTime">Preferred Time</label>
+                            <input type="time" id="preferredTime" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="urgency">Urgency Level</label>
+                        <select id="urgency" required>
+                            <option value="low">Low - General support</option>
+                            <option value="medium">Medium - Need support soon</option>
+                            <option value="high">High - Urgent support needed</option>
+                            <option value="crisis">Crisis - Immediate help needed</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="contactInfo">Contact Information (Anonymous ID will be generated)</label>
+                        <input type="email" id="contactInfo" placeholder="your.email@college.edu" required>
+                    </div>
+                    <button type="submit" class="btn primary">Book Appointment</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Resources Section -->
+        <section id="resources" class="resources-section">
+            <h2>Mental Health Resources</h2>
+            <div class="resource-categories">
+                <div class="resource-card">
+                    <i class="fas fa-video"></i>
+                    <h3>Educational Videos</h3>
+                    <p>Learn about mental health, coping strategies, and wellness techniques</p>
+                    <button class="btn secondary" onclick="loadResources('videos')">Browse Videos</button>
+                </div>
+                <div class="resource-card">
+                    <i class="fas fa-music"></i>
+                    <h3>Relaxation Audio</h3>
+                    <p>Guided meditation, breathing exercises, and calming sounds</p>
+                    <button class="btn secondary" onclick="loadResources('audio')">Listen Now</button>
+                </div>
+                <div class="resource-card">
+                    <i class="fas fa-book"></i>
+                    <h3>Wellness Guides</h3>
+                    <p>Comprehensive guides on mental health topics in regional languages</p>
+                    <button class="btn secondary" onclick="loadResources('guides')">Read Guides</button>
+                </div>
+                <div class="resource-card">
+                    <i class="fas fa-phone"></i>
+                    <h3>Crisis Helplines</h3>
+                    <p>24/7 crisis support numbers and emergency contacts</p>
+                    <button class="btn secondary" onclick="showHelplines()">View Helplines</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Community Section -->
+        <section id="community" class="community-section">
+            <h2>Peer Support Community</h2>
+            <div class="community-container">
+                <div class="forum-categories">
+                    <div class="category-card">
+                        <h3>General Support</h3>
+                        <p>Share experiences and support each other</p>
+                        <span class="post-count">24 recent posts</span>
+                    </div>
+                    <div class="category-card">
+                        <h3>Academic Stress</h3>
+                        <p>Discuss study pressure and exam anxiety</p>
+                        <span class="post-count">18 recent posts</span>
+                    </div>
+                    <div class="category-card">
+                        <h3>Self-Care Tips</h3>
+                        <p>Share wellness practices and healthy habits</p>
+                        <span class="post-count">12 recent posts</span>
+                    </div>
+                </div>
+                <div class="community-guidelines">
+                    <h3>Community Guidelines</h3>
+                    <ul>
+                        <li>Be respectful and supportive</li>
+                        <li>Maintain anonymity</li>
+                        <li>No personal information sharing</li>
+                        <li>Crisis situations require immediate professional help</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Screening Section -->
+        <section id="screening" class="screening-section">
+            <h2>Mental Health Screening</h2>
+            <div class="screening-container">
+                <div class="screening-intro">
+                    <p>Take a confidential mental health assessment to better understand your current wellbeing. This screening includes standardized tools used by mental health professionals.</p>
+                </div>
+                <div class="screening-options">
+                    <div class="screening-card">
+                        <h3>PHQ-9</h3>
+                        <p>Depression screening questionnaire</p>
+                        <button class="btn primary" onclick="startScreening('phq9')">Start PHQ-9</button>
+                    </div>
+                    <div class="screening-card">
+                        <h3>GAD-7</h3>
+                        <p>Anxiety screening questionnaire</p>
+                        <button class="btn primary" onclick="startScreening('gad7')">Start GAD-7</button>
+                    </div>
+                    <div class="screening-card">
+                        <h3>GHQ-12</h3>
+                        <p>General mental health screening</p>
+                        <button class="btn primary" onclick="startScreening('ghq12')">Start GHQ-12</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Emergency Contacts</h3>
+                <p>Crisis Helpline: 1-800-CRISIS</p>
+                <p>Campus Counseling: ext. 2200</p>
+            </div>
+            <div class="footer-section">
+                <h3>Resources</h3>
+                <p>All services are free and confidential</p>
+                <p>Available 24/7 for student support</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+    <script src="js/chat.js"></script>
+    <script src="js/appointments.js"></script>
+    <script src="js/screening.js"></script>
+</body>
+</html>
