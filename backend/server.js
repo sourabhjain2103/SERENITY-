@@ -20,7 +20,7 @@ const PORT = process.env.PORT || 3000;
 app.use(cors({
     origin: process.env.NODE_ENV === 'production' ? 
         'https://yourdomain.com' : 
-        'http://localhost:3000',
+        `http://localhost:${PORT}`,
     credentials: true
 }));
 
@@ -30,18 +30,23 @@ app.use(express.urlencoded({ extended: true }));
 // Serve static files
 app.use(express.static(path.join(__dirname, '../frontend')));
 
-// Database connection
-mongoose.connect(process.env.MONGODB_URI || 'mongodb://localhost:27017/mental_health_platform', {
-    useNewUrlParser: true,
-    useUnifiedTopology: true,
-})
-.then(() => {
-    console.log('✅ Connected to MongoDB');
-})
-.catch((error) => {
-    console.error('❌ MongoDB connection error:', error);
-    process.exit(1);
-});
+// Database connection (optional for development)
+if (process.env.MONGODB_URI && process.env.MONGODB_URI !== 'mongodb://localhost:27017/mental_health_platform') {
+    mongoose.connect(process.env.MONGODB_URI, {
+        useNewUrlParser: true,
+        useUnifiedTopology: true,
+    })
+    .then(() => {
+        console.log('✅ Connected to MongoDB');
+    })
+    .catch((error) => {
+        console.error('❌ MongoDB connection error:', error);
+        console.log('⚠️  Continuing without database - using in-memory storage for development');
+    });
+} else {
+    console.log('📝 Running in development mode without MongoDB');
+    console.log('💡 Data will be stored in memory only');
+}
 
 // API Routes
 app.use('/api/auth', authRoutes);
@@ -56,7 +61,7 @@ app.use('/api/admin', adminRoutes);
 app.get('/api/health', (req, res) => {
     res.status(200).json({
         status: 'OK',
-        message: 'Mental Health Platform API is running',
+        message: 'Serenity Platform API is running',
         timestamp: new Date().toISOString(),
         environment: process.env.NODE_ENV || 'development'
     });
@@ -89,8 +94,11 @@ app.use((error, req, res, next) => {
 process.on('SIGINT', async () => {
     console.log('\n🔄 Shutting down server...');
     try {
-        await mongoose.connection.close();
-        console.log('✅ Database connection closed');
+        if (mongoose.connection.readyState !== 0) {
+            await mongoose.connection.close();
+            console.log('✅ Database connection closed');
+        }
+        console.log('✅ Server shutdown complete');
         process.exit(0);
     } catch (error) {
         console.error('❌ Error during shutdown:', error);
@@ -100,7 +108,7 @@ process.on('SIGINT', async () => {
 
 // Start server
 app.listen(PORT, () => {
-    console.log(`🚀 Mental Health Platform server running on port ${PORT}`);
+    console.log(`🚀 Serenity Platform server running on port ${PORT}`);
     console.log(`📍 Environment: ${process.env.NODE_ENV || 'development'}`);
     console.log(`🌐 Access at: http://localhost:${PORT}`);
 });

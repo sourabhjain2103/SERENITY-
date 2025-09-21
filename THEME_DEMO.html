@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color Themes Demo - Mental Health Platform</title>
+    <link rel="stylesheet" href="frontend/css/main.css">
+    <link rel="stylesheet" href="frontend/css/components.css">
+    <link rel="stylesheet" href="frontend/css/3d-effects.css">
+    <link rel="stylesheet" href="frontend/css/color-themes.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Theme Demo Header -->
+    <header class="demo-header" style="background: var(--gradient-3d-primary); color: white; padding: 2rem; text-align: center; margin-bottom: 3rem;">
+        <h1 class="text-3d-glow">🎨 Color Theme Showcase</h1>
+        <p style="font-size: 1.2rem; margin-top: 1rem;">Mental Health Platform - Choose Your Perfect Color Theme</p>
+    </header>
+
+    <!-- Quick Theme Buttons -->
+    <div class="quick-themes" style="display: flex; justify-content: center; gap: 1rem; margin-bottom: 3rem; flex-wrap: wrap;">
+        <button class="btn primary btn-3d hover-3d-scale" onclick="selectTheme('default')">🎨 Original</button>
+        <button class="btn primary btn-3d hover-3d-scale" onclick="selectTheme('ocean')">🌊 Ocean</button>
+        <button class="btn primary btn-3d hover-3d-scale" onclick="selectTheme('forest')">🌲 Forest</button>
+        <button class="btn primary btn-3d hover-3d-scale" onclick="selectTheme('sunrise')">🌅 Sunrise</button>
+        <button class="btn primary btn-3d hover-3d-scale" onclick="selectTheme('lavender')">💜 Lavender</button>
+        <button class="btn primary btn-3d hover-3d-scale" onclick="selectTheme('healthcare')">🏥 Healthcare</button>
+        <button class="btn primary btn-3d hover-3d-scale" onclick="selectTheme('embrace')">🤗 Embrace</button>
+        <button class="btn primary btn-3d hover-3d-scale" onclick="selectTheme('dark-calm')">🌙 Dark</button>
+    </div>
+
+    <!-- Demo Content -->
+    <div class="demo-container" style="max-width: 1200px; margin: 0 auto; padding: 0 2rem;">
+        
+        <!-- Hero Section Demo -->
+        <section class="hero-section scene-3d bg-3d" style="margin-bottom: 4rem; padding: 4rem 2rem; border-radius: 20px;">
+            <div class="hero-content element-3d depth-2">
+                <h1 class="text-3d-glow">Welcome to Your Mental Health Support Platform</h1>
+                <p class="depth-1" style="font-size: 1.2rem; margin: 2rem 0;">A safe, confidential space for college students to access mental health resources, support, and professional guidance.</p>
+                <div class="hero-buttons" style="display: flex; gap: 1rem; justify-content: center; margin: 2rem 0;">
+                    <button class="btn primary btn-3d hover-3d-lift">Quick Mental Health Check</button>
+                    <button class="btn secondary btn-3d hover-3d-scale">Get Immediate Support</button>
+                </div>
+            </div>
+            <div class="hero-stats scene-3d" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 2rem; margin-top: 3rem;">
+                <div class="stat-card card-3d hover-3d-tilt floating-3d">
+                    <h3>24/7</h3>
+                    <p>Available Support</p>
+                </div>
+                <div class="stat-card card-3d hover-3d-tilt floating-3d">
+                    <h3>100%</h3>
+                    <p>Confidential</p>
+                </div>
+                <div class="stat-card card-3d hover-3d-tilt floating-3d">
+                    <h3>Free</h3>
+                    <p>All Services</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3D Cards Demo -->
+        <section style="margin-bottom: 4rem;">
+            <h2 class="text-3d" style="text-align: center; margin-bottom: 2rem;">3D Resource Cards</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem;">
+                <div class="card-3d-flip hover-3d-scale">
+                    <div class="card-3d-flip-inner">
+                        <div class="card-3d-flip-front">
+                            <i class="fas fa-video" style="font-size: 3rem; margin-bottom: 1rem;"></i>
+                            <h3>Educational Videos</h3>
+                            <p>Learn about mental health, coping strategies, and wellness techniques</p>
+                        </div>
+                        <div class="card-3d-flip-back">
+                            <h3>Video Library</h3>
+                            <p>• Understanding Anxiety<br>• Coping with Depression<br>• Study Stress Management<br>• Building Resilience</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-3d-flip hover-3d-scale">
+                    <div class="card-3d-flip-inner">
+                        <div class="card-3d-flip-front">
+                            <i class="fas fa-music" style="font-size: 3rem; margin-bottom: 1rem;"></i>
+                            <h3>Relaxation Audio</h3>
+                            <p>Guided meditation, breathing exercises, and calming sounds</p>
+                        </div>
+                        <div class="card-3d-flip-back">
+                            <h3>Audio Collection</h3>
+                            <p>• 5-minute Meditations<br>• Breathing Exercises<br>• Sleep Stories<br>• Nature Sounds</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Form Demo -->
+        <section style="margin-bottom: 4rem;">
+            <h2 class="text-3d" style="text-align: center; margin-bottom: 2rem;">3D Form Elements</h2>
+            <div class="form-3d card-3d hover-3d-lift" style="max-width: 600px; margin: 0 auto; padding: 2rem;">
+                <div class="form-group" style="margin-bottom: 1.5rem; position: relative;">
+                    <input type="text" class="input-3d" placeholder=" " required>
+                    <label class="label-3d">Full Name</label>
+                </div>
+                <div class="form-group" style="margin-bottom: 1.5rem; position: relative;">
+                    <input type="email" class="input-3d" placeholder=" " required>
+                    <label class="label-3d">Email Address</label>
+                </div>
+                <div style="text-align: center;">
+                    <button type="button" class="btn primary btn-3d hover-3d-lift">Submit Form</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Community Cards Demo -->
+        <section style="margin-bottom: 4rem;">
+            <h2 class="text-3d" style="text-align: center; margin-bottom: 2rem;">Community Section</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
+                <div class="card-3d hover-3d-lift floating-3d" style="padding: 2rem; position: relative;">
+                    <div class="card-3d-indicator" style="position: absolute; top: 15px; right: 15px; width: 12px; height: 12px; background: var(--accent-green); border-radius: 50%;"></div>
+                    <h3>General Support</h3>
+                    <p>Share experiences and support each other</p>
+                    <span style="color: var(--gray-600); font-size: 0.9rem;">24 recent posts</span>
+                </div>
+                <div class="card-3d hover-3d-lift floating-3d" style="padding: 2rem; position: relative;">
+                    <div class="card-3d-indicator" style="position: absolute; top: 15px; right: 15px; width: 12px; height: 12px; background: var(--accent-orange); border-radius: 50%;"></div>
+                    <h3>Academic Stress</h3>
+                    <p>Discuss study pressure and exam anxiety</p>
+                    <span style="color: var(--gray-600); font-size: 0.9rem;">18 recent posts</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Progress Indicators Demo -->
+        <section style="margin-bottom: 4rem;">
+            <h2 class="text-3d" style="text-align: center; margin-bottom: 2rem;">Progress Indicators</h2>
+            <div style="max-width: 600px; margin: 0 auto;">
+                <div style="margin-bottom: 2rem;">
+                    <p style="margin-bottom: 0.5rem; font-weight: 600;">PHQ-9 Screening Progress</p>
+                    <div class="progress-3d">
+                        <div class="progress-3d-bar" style="width: 85%;"></div>
+                    </div>
+                </div>
+                <div style="margin-bottom: 2rem;">
+                    <p style="margin-bottom: 0.5rem; font-weight: 600;">GAD-7 Screening Progress</p>
+                    <div class="progress-3d">
+                        <div class="progress-3d-bar" style="width: 70%;"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Button Variations Demo -->
+        <section style="margin-bottom: 4rem;">
+            <h2 class="text-3d" style="text-align: center; margin-bottom: 2rem;">Button Variations</h2>
+            <div style="display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap;">
+                <button class="btn primary btn-3d hover-3d-lift">Primary Button</button>
+                <button class="btn secondary btn-3d hover-3d-scale">Secondary Button</button>
+                <button class="emergency-fab btn-3d hover-3d-scale floating-3d" style="position: relative; width: 60px; height: 60px;">
+                    <i class="fas fa-phone"></i>
+                </button>
+            </div>
+        </section>
+    </div>
+
+    <!-- Theme Instructions -->
+    <div class="instructions" style="background: var(--gray-100); padding: 2rem; margin: 4rem 0; border-radius: 20px; max-width: 800px; margin-left: auto; margin-right: auto;">
+        <h3 style="text-align: center; margin-bottom: 1rem;">🎨 How to Use Themes</h3>
+        <ol style="line-height: 2;">
+            <li><strong>Click the theme buttons above</strong> to instantly switch between different color schemes</li>
+            <li><strong>Look for the theme switcher</strong> in the top-right corner (🎨 button) on the main site</li>
+            <li><strong>Hover over cards and buttons</strong> to see the 3D effects in action</li>
+            <li><strong>Try the form fields</strong> to see the floating label animations</li>
+            <li><strong>Your theme preference</strong> is automatically saved for future visits</li>
+        </ol>
+        <div style="text-align: center; margin-top: 2rem;">
+            <p style="font-size: 1.1rem; color: var(--gray-700);">
+                <strong>Recommended for Mental Health:</strong> 🌊 Ocean or 💜 Lavender themes for their calming properties
+            </p>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="frontend/js/main.js"></script>
+    <script src="frontend/js/3d-interactions.js"></script>
+    <script src="frontend/js/theme-switcher.js"></script>
+    
+    <script>
+        // Demo-specific enhancements
+        document.addEventListener('DOMContentLoaded', function() {
+            // Add some demo-specific interactions
+            console.log('🎨 Theme Demo Loaded!');
+            
+            // Show welcome message
+            setTimeout(() => {
+                showThemeNotification('Welcome to the Theme Showcase! Try different themes above. 🎨');
+            }, 1000);
+        });
+    </script>
+</body>
+</html>

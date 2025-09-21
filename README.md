@@ -1,6 +1,6 @@
-# Mental Health Platform - Digital Psychological Intervention System
+# Serenity - Digital Psychological Intervention System
 
-A comprehensive web-based platform designed to address mental health challenges among college students through AI-guided support, professional counseling services, peer community, and psychological assessment tools.
+Serenity is a comprehensive web-based platform designed to address mental health challenges among college students through AI-guided support, professional counseling services, peer community, and psychological assessment tools.
 
 ## 🎯 Project Overview
 

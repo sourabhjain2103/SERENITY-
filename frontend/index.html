@@ -3,25 +3,27 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mental Health Support Platform</title>
+    <title>Serenity - Mental Health Support Platform</title>
     <link rel="stylesheet" href="css/main.css">
     <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/3d-effects.css">
+    <link rel="stylesheet" href="css/color-themes.css">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
 </head>
 <body>
     <header class="header">
-        <nav class="navbar">
-            <div class="nav-brand">
+        <nav class="navbar nav-3d scene-3d">
+            <div class="nav-brand hover-3d-scale">
                 <i class="fas fa-heart"></i>
-                <span>MindCare Platform</span>
+                <span>Serenity Platform</span>
             </div>
             <ul class="nav-menu">
-                <li><a href="#home" class="nav-link">Home</a></li>
-                <li><a href="#chat" class="nav-link">AI Support</a></li>
-                <li><a href="#resources" class="nav-link">Resources</a></li>
-                <li><a href="#appointments" class="nav-link">Book Appointment</a></li>
-                <li><a href="#community" class="nav-link">Peer Support</a></li>
-                <li><a href="#screening" class="nav-link">Mental Health Check</a></li>
+                <li><a href="#home" class="nav-link nav-item-3d">Home</a></li>
+                <li><a href="#chat" class="nav-link nav-item-3d">AI Support</a></li>
+                <li><a href="#resources" class="nav-link nav-item-3d">Resources</a></li>
+                <li><a href="#appointments" class="nav-link nav-item-3d">Book Appointment</a></li>
+                <li><a href="#community" class="nav-link nav-item-3d">Peer Support</a></li>
+                <li><a href="#screening" class="nav-link nav-item-3d">Mental Health Check</a></li>
             </ul>
             <div class="nav-toggle">
                 <span class="bar"></span>
@@ -33,25 +35,39 @@
 
     <main class="main-content">
         <!-- Home Section -->
-        <section id="home" class="hero-section">
-            <div class="hero-content">
-                <h1>Welcome to Your Mental Health Support Platform</h1>
-                <p>A safe, confidential space for college students to access mental health resources, support, and professional guidance.</p>
+        <section id="home" class="hero-section scene-3d bg-3d">
+            <!-- 3D Floating Background Elements -->
+            <div class="floating-3d" style="position: absolute; top: 10%; left: 10%; font-size: 3rem; opacity: 0.1; color: white;">
+                <i class="fas fa-heart"></i>
+            </div>
+            <div class="floating-3d" style="position: absolute; top: 20%; right: 15%; font-size: 2.5rem; opacity: 0.1; color: white;">
+                <i class="fas fa-brain"></i>
+            </div>
+            <div class="floating-3d" style="position: absolute; bottom: 30%; left: 20%; font-size: 2rem; opacity: 0.1; color: white;">
+                <i class="fas fa-hands-helping"></i>
+            </div>
+            <div class="floating-3d" style="position: absolute; bottom: 40%; right: 25%; font-size: 2.5rem; opacity: 0.1; color: white;">
+                <i class="fas fa-smile"></i>
+            </div>
+            
+            <div class="hero-content element-3d depth-2">
+                <h1 class="text-3d-glow">Welcome to Serenity</h1>
+                <p class="depth-1">A safe, confidential space for college students to access mental health resources, support, and professional guidance.</p>
                 <div class="hero-buttons">
-                    <button class="btn primary" onclick="startQuickAssessment()">Quick Mental Health Check</button>
-                    <button class="btn secondary" onclick="scrollToSection('chat')">Get Immediate Support</button>
+                    <button class="btn primary btn-3d hover-3d-lift" onclick="startQuickAssessment()">Quick Mental Health Check</button>
+                    <button class="btn secondary btn-3d hover-3d-scale" onclick="scrollToSection('chat')">Get Immediate Support</button>
                 </div>
             </div>
-            <div class="hero-stats">
-                <div class="stat-card">
+            <div class="hero-stats scene-3d">
+                <div class="stat-card card-3d hover-3d-tilt floating-3d">
                     <h3>24/7</h3>
                     <p>Available Support</p>
                 </div>
-                <div class="stat-card">
+                <div class="stat-card card-3d hover-3d-tilt floating-3d">
                     <h3>100%</h3>
                     <p>Confidential</p>
                 </div>
-                <div class="stat-card">
+                <div class="stat-card card-3d hover-3d-tilt floating-3d">
                     <h3>Free</h3>
                     <p>All Services</p>
                 </div>
@@ -59,19 +75,19 @@
         </section>
 
         <!-- AI Chat Section -->
-        <section id="chat" class="chat-section">
-            <h2>AI-Guided Support</h2>
-            <div class="chat-container">
-                <div class="chat-messages" id="chatMessages">
-                    <div class="message bot-message">
+        <section id="chat" class="chat-section scene-3d bg-3d">
+            <h2 class="text-3d">AI-Guided Support</h2>
+            <div class="chat-container card-3d">
+                <div class="chat-messages scene-3d" id="chatMessages">
+                    <div class="message bot-message message-3d floating-3d">
                         <div class="message-content">
                             <p>Hello! I'm your AI mental health assistant. I'm here to provide support and coping strategies. How are you feeling today?</p>
                         </div>
                     </div>
                 </div>
-                <div class="chat-input-container">
-                    <input type="text" id="chatInput" placeholder="Type your message here..." />
-                    <button id="sendButton" class="chat-send-btn">
+                <div class="chat-input-container form-3d">
+                    <input type="text" id="chatInput" class="input-3d" placeholder="Type your message here..." />
+                    <button id="sendButton" class="chat-send-btn btn-3d hover-3d-scale">
                         <i class="fas fa-paper-plane"></i>
                     </button>
                 </div>
@@ -79,101 +95,136 @@
         </section>
 
         <!-- Appointment Booking Section -->
-        <section id="appointments" class="appointment-section">
-            <h2>Book Confidential Appointment</h2>
+        <section id="appointments" class="appointment-section scene-3d">
+            <h2 class="text-3d">Book Confidential Appointment</h2>
             <div class="appointment-container">
-                <form class="appointment-form" id="appointmentForm">
+                <form class="appointment-form form-3d card-3d hover-3d-lift" id="appointmentForm">
                     <div class="form-group">
-                        <label for="appointmentType">Appointment Type</label>
-                        <select id="appointmentType" required>
+                        <select id="appointmentType" class="input-3d" required>
                             <option value="">Select appointment type</option>
                             <option value="counseling">Individual Counseling</option>
                             <option value="crisis">Crisis Intervention</option>
                             <option value="group">Group Therapy</option>
                             <option value="consultation">Mental Health Consultation</option>
                         </select>
+                        <label for="appointmentType" class="label-3d">Appointment Type</label>
                     </div>
                     <div class="form-row">
-                        <div class="form-group">
-                            <label for="preferredDate">Preferred Date</label>
-                            <input type="date" id="preferredDate" required>
+                        <div class="form-group" style="position: relative;">
+                            <input type="date" id="preferredDate" class="input-3d" required>
+                            <label for="preferredDate" class="label-3d">Preferred Date</label>
                         </div>
-                        <div class="form-group">
-                            <label for="preferredTime">Preferred Time</label>
-                            <input type="time" id="preferredTime" required>
+                        <div class="form-group" style="position: relative;">
+                            <input type="time" id="preferredTime" class="input-3d" required>
+                            <label for="preferredTime" class="label-3d">Preferred Time</label>
                         </div>
                     </div>
                     <div class="form-group">
-                        <label for="urgency">Urgency Level</label>
-                        <select id="urgency" required>
+                        <select id="urgency" class="input-3d" required>
                             <option value="low">Low - General support</option>
                             <option value="medium">Medium - Need support soon</option>
                             <option value="high">High - Urgent support needed</option>
                             <option value="crisis">Crisis - Immediate help needed</option>
                         </select>
+                        <label for="urgency" class="label-3d">Urgency Level</label>
                     </div>
-                    <div class="form-group">
-                        <label for="contactInfo">Contact Information (Anonymous ID will be generated)</label>
-                        <input type="email" id="contactInfo" placeholder="your.email@college.edu" required>
+                    <div class="form-group" style="position: relative;">
+                        <input type="email" id="contactInfo" class="input-3d" placeholder=" " required>
+                        <label for="contactInfo" class="label-3d">Contact Information (Anonymous ID will be generated)</label>
                     </div>
-                    <button type="submit" class="btn primary">Book Appointment</button>
+                    <button type="submit" class="btn primary btn-3d hover-3d-lift">Book Appointment</button>
                 </form>
             </div>
         </section>
 
         <!-- Resources Section -->
-        <section id="resources" class="resources-section">
-            <h2>Mental Health Resources</h2>
+        <section id="resources" class="resources-section scene-3d">
+            <h2 class="text-3d">Mental Health Resources</h2>
             <div class="resource-categories">
-                <div class="resource-card">
-                    <i class="fas fa-video"></i>
-                    <h3>Educational Videos</h3>
-                    <p>Learn about mental health, coping strategies, and wellness techniques</p>
-                    <button class="btn secondary" onclick="loadResources('videos')">Browse Videos</button>
+                <div class="card-3d-flip hover-3d-scale">
+                    <div class="card-3d-flip-inner">
+                        <div class="card-3d-flip-front">
+                            <i class="fas fa-video" style="font-size: 3rem; margin-bottom: 1rem;"></i>
+                            <h3>Educational Videos</h3>
+                            <p>Learn about mental health, coping strategies, and wellness techniques</p>
+                        </div>
+                        <div class="card-3d-flip-back">
+                            <h3>Video Library</h3>
+                            <p>• Understanding Anxiety<br>• Coping with Depression<br>• Study Stress Management<br>• Building Resilience</p>
+                            <button class="btn secondary btn-3d" onclick="loadResources('videos')">Browse Videos</button>
+                        </div>
+                    </div>
                 </div>
-                <div class="resource-card">
-                    <i class="fas fa-music"></i>
-                    <h3>Relaxation Audio</h3>
-                    <p>Guided meditation, breathing exercises, and calming sounds</p>
-                    <button class="btn secondary" onclick="loadResources('audio')">Listen Now</button>
+                <div class="card-3d-flip hover-3d-scale">
+                    <div class="card-3d-flip-inner">
+                        <div class="card-3d-flip-front">
+                            <i class="fas fa-music" style="font-size: 3rem; margin-bottom: 1rem;"></i>
+                            <h3>Relaxation Audio</h3>
+                            <p>Guided meditation, breathing exercises, and calming sounds</p>
+                        </div>
+                        <div class="card-3d-flip-back">
+                            <h3>Audio Collection</h3>
+                            <p>• 5-minute Meditations<br>• Breathing Exercises<br>• Sleep Stories<br>• Nature Sounds</p>
+                            <button class="btn secondary btn-3d" onclick="loadResources('audio')">Listen Now</button>
+                        </div>
+                    </div>
                 </div>
-                <div class="resource-card">
-                    <i class="fas fa-book"></i>
-                    <h3>Wellness Guides</h3>
-                    <p>Comprehensive guides on mental health topics in regional languages</p>
-                    <button class="btn secondary" onclick="loadResources('guides')">Read Guides</button>
+                <div class="card-3d-flip hover-3d-scale">
+                    <div class="card-3d-flip-inner">
+                        <div class="card-3d-flip-front">
+                            <i class="fas fa-book" style="font-size: 3rem; margin-bottom: 1rem;"></i>
+                            <h3>Wellness Guides</h3>
+                            <p>Comprehensive guides on mental health topics in regional languages</p>
+                        </div>
+                        <div class="card-3d-flip-back">
+                            <h3>Guide Topics</h3>
+                            <p>• Mental Health First Aid<br>• College Life Balance<br>• Building Resilience<br>• Stress Management</p>
+                            <button class="btn secondary btn-3d" onclick="loadResources('guides')">Read Guides</button>
+                        </div>
+                    </div>
                 </div>
-                <div class="resource-card">
-                    <i class="fas fa-phone"></i>
-                    <h3>Crisis Helplines</h3>
-                    <p>24/7 crisis support numbers and emergency contacts</p>
-                    <button class="btn secondary" onclick="showHelplines()">View Helplines</button>
+                <div class="card-3d-flip hover-3d-scale">
+                    <div class="card-3d-flip-inner">
+                        <div class="card-3d-flip-front">
+                            <i class="fas fa-phone" style="font-size: 3rem; margin-bottom: 1rem;"></i>
+                            <h3>Crisis Helplines</h3>
+                            <p>24/7 crisis support numbers and emergency contacts</p>
+                        </div>
+                        <div class="card-3d-flip-back">
+                            <h3>Emergency Support</h3>
+                            <p>• Crisis Hotline: 1-800-CRISIS<br>• Campus Counseling: ext. 2200<br>• Student Support: ext. 3100<br>• Emergency: 911</p>
+                            <button class="btn secondary btn-3d" onclick="showHelplines()">View Helplines</button>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
 
         <!-- Community Section -->
-        <section id="community" class="community-section">
-            <h2>Peer Support Community</h2>
+        <section id="community" class="community-section scene-3d">
+            <h2 class="text-3d">Peer Support Community</h2>
             <div class="community-container">
                 <div class="forum-categories">
-                    <div class="category-card">
+                    <div class="category-card card-3d hover-3d-lift floating-3d">
                         <h3>General Support</h3>
                         <p>Share experiences and support each other</p>
                         <span class="post-count">24 recent posts</span>
+                        <div class="card-3d-indicator" style="position: absolute; top: 10px; right: 10px; width: 10px; height: 10px; background: #4ecdc4; border-radius: 50%; animation: glow3d 2s ease-in-out infinite alternate;"></div>
                     </div>
-                    <div class="category-card">
+                    <div class="category-card card-3d hover-3d-lift floating-3d" style="animation-delay: 1s;">
                         <h3>Academic Stress</h3>
                         <p>Discuss study pressure and exam anxiety</p>
                         <span class="post-count">18 recent posts</span>
+                        <div class="card-3d-indicator" style="position: absolute; top: 10px; right: 10px; width: 10px; height: 10px; background: #ffa726; border-radius: 50%; animation: glow3d 2s ease-in-out infinite alternate;"></div>
                     </div>
-                    <div class="category-card">
+                    <div class="category-card card-3d hover-3d-lift floating-3d" style="animation-delay: 2s;">
                         <h3>Self-Care Tips</h3>
                         <p>Share wellness practices and healthy habits</p>
                         <span class="post-count">12 recent posts</span>
+                        <div class="card-3d-indicator" style="position: absolute; top: 10px; right: 10px; width: 10px; height: 10px; background: #ff6b6b; border-radius: 50%; animation: glow3d 2s ease-in-out infinite alternate;"></div>
                     </div>
                 </div>
-                <div class="community-guidelines">
+                <div class="community-guidelines card-3d hover-3d-scale">
                     <h3>Community Guidelines</h3>
                     <ul>
                         <li>Be respectful and supportive</li>
@@ -186,42 +237,56 @@
         </section>
 
         <!-- Screening Section -->
-        <section id="screening" class="screening-section">
-            <h2>Mental Health Screening</h2>
+        <section id="screening" class="screening-section scene-3d bg-3d">
+            <h2 class="text-3d">Mental Health Screening</h2>
             <div class="screening-container">
-                <div class="screening-intro">
+                <div class="screening-intro card-3d hover-3d-scale">
                     <p>Take a confidential mental health assessment to better understand your current wellbeing. This screening includes standardized tools used by mental health professionals.</p>
                 </div>
                 <div class="screening-options">
-                    <div class="screening-card">
+                    <div class="screening-card card-3d hover-3d-lift floating-3d">
                         <h3>PHQ-9</h3>
                         <p>Depression screening questionnaire</p>
-                        <button class="btn primary" onclick="startScreening('phq9')">Start PHQ-9</button>
+                        <div class="progress-3d" style="margin: 1rem 0;">
+                            <div class="progress-3d-bar" style="width: 85%;"></div>
+                        </div>
+                        <button class="btn primary btn-3d hover-3d-scale" onclick="startScreening('phq9')">Start PHQ-9</button>
                     </div>
-                    <div class="screening-card">
+                    <div class="screening-card card-3d hover-3d-lift floating-3d" style="animation-delay: 0.5s;">
                         <h3>GAD-7</h3>
                         <p>Anxiety screening questionnaire</p>
-                        <button class="btn primary" onclick="startScreening('gad7')">Start GAD-7</button>
+                        <div class="progress-3d" style="margin: 1rem 0;">
+                            <div class="progress-3d-bar" style="width: 92%;"></div>
+                        </div>
+                        <button class="btn primary btn-3d hover-3d-scale" onclick="startScreening('gad7')">Start GAD-7</button>
                     </div>
-                    <div class="screening-card">
+                    <div class="screening-card card-3d hover-3d-lift floating-3d" style="animation-delay: 1s;">
                         <h3>GHQ-12</h3>
                         <p>General mental health screening</p>
-                        <button class="btn primary" onclick="startScreening('ghq12')">Start GHQ-12</button>
+                        <div class="progress-3d" style="margin: 1rem 0;">
+                            <div class="progress-3d-bar" style="width: 78%;"></div>
+                        </div>
+                        <button class="btn primary btn-3d hover-3d-scale" onclick="startScreening('ghq12')">Start GHQ-12</button>
                     </div>
                 </div>
             </div>
         </section>
     </main>
 
-    <footer class="footer">
+    <!-- Emergency Floating Action Button -->
+    <button class="emergency-fab btn-3d hover-3d-scale floating-3d" onclick="showHelplines()" title="Emergency Support">
+        <i class="fas fa-phone"></i>
+    </button>
+
+    <footer class="footer scene-3d">
         <div class="footer-content">
-            <div class="footer-section">
-                <h3>Emergency Contacts</h3>
+            <div class="footer-section card-3d hover-3d-lift">
+                <h3 class="text-3d-glow">Emergency Contacts</h3>
                 <p>Crisis Helpline: 1-800-CRISIS</p>
                 <p>Campus Counseling: ext. 2200</p>
             </div>
-            <div class="footer-section">
-                <h3>Resources</h3>
+            <div class="footer-section card-3d hover-3d-lift" style="animation-delay: 0.3s;">
+                <h3 class="text-3d-glow">Resources</h3>
                 <p>All services are free and confidential</p>
                 <p>Available 24/7 for student support</p>
             </div>
@@ -233,5 +298,7 @@
     <script src="js/chat.js"></script>
     <script src="js/appointments.js"></script>
     <script src="js/screening.js"></script>
+    <script src="js/3d-interactions.js"></script>
+    <script src="js/theme-switcher.js"></script>
 </body>
 </html>

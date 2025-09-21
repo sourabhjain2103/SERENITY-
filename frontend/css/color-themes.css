@@ -1,0 +1,318 @@
+/* Color Theme Options for Mental Health Platform */
+
+/* ========================================
+   THEME 1: CALMING OCEAN (Recommended for mental health)
+   ======================================== */
+.theme-ocean {
+    /* Primary Colors - Calming Blues & Teals */
+    --primary-color: #2DD4BF; /* Teal */
+    --primary-dark: #0D9488;
+    --primary-light: #CCFBF1;
+    --primary-gradient: linear-gradient(135deg, #2DD4BF 0%, #0891B2 100%);
+    
+    /* Secondary Colors - Warm Coral */
+    --secondary-color: #FB7185;
+    --secondary-dark: #F43F5E;
+    --secondary-light: #FCE7F3;
+    
+    /* Accent Colors */
+    --accent-green: #34D399;
+    --accent-orange: #FBBF24;
+    --accent-purple: #A78BFA;
+    
+    /* 3D Gradients */
+    --gradient-3d-primary: linear-gradient(135deg, #2DD4BF 0%, #0891B2 50%, #2DD4BF 100%);
+    --gradient-3d-secondary: linear-gradient(135deg, #FB7185 0%, #FBBF24 50%, #FB7185 100%);
+    --gradient-3d-success: linear-gradient(135deg, #34D399 0%, #10B981 50%, #34D399 100%);
+    
+    /* Background */
+    background: linear-gradient(135deg, #F0FDFA 0%, #CCFBF1 100%);
+}
+
+/* ========================================
+   THEME 2: FOREST WELLNESS (Nature-inspired)
+   ======================================== */
+.theme-forest {
+    /* Primary Colors - Earthy Greens */
+    --primary-color: #059669; /* Forest Green */
+    --primary-dark: #047857;
+    --primary-light: #D1FAE5;
+    --primary-gradient: linear-gradient(135deg, #059669 0%, #047857 100%);
+    
+    /* Secondary Colors - Warm Amber */
+    --secondary-color: #F59E0B;
+    --secondary-dark: #D97706;
+    --secondary-light: #FEF3C7;
+    
+    /* Accent Colors */
+    --accent-green: #10B981;
+    --accent-orange: #FB923C;
+    --accent-purple: #8B5CF6;
+    
+    /* 3D Gradients */
+    --gradient-3d-primary: linear-gradient(135deg, #059669 0%, #047857 50%, #059669 100%);
+    --gradient-3d-secondary: linear-gradient(135deg, #F59E0B 0%, #FB923C 50%, #F59E0B 100%);
+    --gradient-3d-success: linear-gradient(135deg, #10B981 0%, #059669 50%, #10B981 100%);
+    
+    /* Background */
+    background: linear-gradient(135deg, #F7FEF0 0%, #D1FAE5 100%);
+}
+
+/* ========================================
+   THEME 3: SUNRISE THERAPY (Warm & Hopeful)
+   ======================================== */
+.theme-sunrise {
+    /* Primary Colors - Sunrise Orange/Pink */
+    --primary-color: #F97316; /* Orange */
+    --primary-dark: #EA580C;
+    --primary-light: #FED7AA;
+    --primary-gradient: linear-gradient(135deg, #F97316 0%, #EC4899 100%);
+    
+    /* Secondary Colors - Soft Pink */
+    --secondary-color: #EC4899;
+    --secondary-dark: #DB2777;
+    --secondary-light: #FCE7F3;
+    
+    /* Accent Colors */
+    --accent-green: #22C55E;
+    --accent-orange: #FBBF24;
+    --accent-purple: #A855F7;
+    
+    /* 3D Gradients */
+    --gradient-3d-primary: linear-gradient(135deg, #F97316 0%, #EC4899 50%, #F97316 100%);
+    --gradient-3d-secondary: linear-gradient(135deg, #EC4899 0%, #A855F7 50%, #EC4899 100%);
+    --gradient-3d-success: linear-gradient(135deg, #22C55E 0%, #16A34A 50%, #22C55E 100%);
+    
+    /* Background */
+    background: linear-gradient(135deg, #FFF7ED 0%, #FED7AA 100%);
+}
+
+/* ========================================
+   THEME 4: LAVENDER CALM (Purple & Peaceful)
+   ======================================== */
+.theme-lavender {
+    /* Primary Colors - Calming Purples */
+    --primary-color: #8B5CF6; /* Violet */
+    --primary-dark: #7C3AED;
+    --primary-light: #EDE9FE;
+    --primary-gradient: linear-gradient(135deg, #8B5CF6 0%, #A855F7 100%);
+    
+    /* Secondary Colors - Soft Blue */
+    --secondary-color: #3B82F6;
+    --secondary-dark: #2563EB;
+    --secondary-light: #DBEAFE;
+    
+    /* Accent Colors */
+    --accent-green: #06D6A0;
+    --accent-orange: #FFD60A;
+    --accent-purple: #B794F6;
+    
+    /* 3D Gradients */
+    --gradient-3d-primary: linear-gradient(135deg, #8B5CF6 0%, #A855F7 50%, #8B5CF6 100%);
+    --gradient-3d-secondary: linear-gradient(135deg, #3B82F6 0%, #06D6A0 50%, #3B82F6 100%);
+    --gradient-3d-success: linear-gradient(135deg, #06D6A0 0%, #059669 50%, #06D6A0 100%);
+    
+    /* Background */
+    background: linear-gradient(135deg, #FAF5FF 0%, #EDE9FE 100%);
+}
+
+/* ========================================
+   THEME 5: MODERN HEALTHCARE (Professional)
+   ======================================== */
+.theme-healthcare {
+    /* Primary Colors - Medical Blue */
+    --primary-color: #0EA5E9; /* Sky Blue */
+    --primary-dark: #0284C7;
+    --primary-light: #E0F2FE;
+    --primary-gradient: linear-gradient(135deg, #0EA5E9 0%, #0284C7 100%);
+    
+    /* Secondary Colors - Clean Green */
+    --secondary-color: #10B981;
+    --secondary-dark: #059669;
+    --secondary-light: #D1FAE5;
+    
+    /* Accent Colors */
+    --accent-green: #22C55E;
+    --accent-orange: #F59E0B;
+    --accent-purple: #8B5CF6;
+    
+    /* 3D Gradients */
+    --gradient-3d-primary: linear-gradient(135deg, #0EA5E9 0%, #0284C7 50%, #0EA5E9 100%);
+    --gradient-3d-secondary: linear-gradient(135deg, #10B981 0%, #22C55E 50%, #10B981 100%);
+    --gradient-3d-success: linear-gradient(135deg, #22C55E 0%, #16A34A 50%, #22C55E 100%);
+    
+    /* Background */
+    background: linear-gradient(135deg, #F0F9FF 0%, #E0F2FE 100%);
+}
+
+/* ========================================
+   THEME 6: WARM EMBRACE (Comforting)
+   ======================================== */
+.theme-embrace {
+    /* Primary Colors - Warm Coral/Peach */
+    --primary-color: #FB7185; /* Rose */
+    --primary-dark: #F43F5E;
+    --primary-light: #FCE7F3;
+    --primary-gradient: linear-gradient(135deg, #FB7185 0%, #F97316 100%);
+    
+    /* Secondary Colors - Soft Yellow */
+    --secondary-color: #FBBF24;
+    --secondary-dark: #F59E0B;
+    --secondary-light: #FEF3C7;
+    
+    /* Accent Colors */
+    --accent-green: #34D399;
+    --accent-orange: #FB923C;
+    --accent-purple: #C084FC;
+    
+    /* 3D Gradients */
+    --gradient-3d-primary: linear-gradient(135deg, #FB7185 0%, #F97316 50%, #FB7185 100%);
+    --gradient-3d-secondary: linear-gradient(135deg, #FBBF24 0%, #34D399 50%, #FBBF24 100%);
+    --gradient-3d-success: linear-gradient(135deg, #34D399 0%, #10B981 50%, #34D399 100%);
+    
+    /* Background */
+    background: linear-gradient(135deg, #FFFBEB 0%, #FEF3C7 100%);
+}
+
+/* ========================================
+   DARK THEMES
+   ======================================== */
+
+/* DARK THEME 1: MIDNIGHT CALM */
+.theme-dark-calm {
+    /* Primary Colors - Soft Cyan */
+    --primary-color: #22D3EE;
+    --primary-dark: #0891B2;
+    --primary-light: #164E63;
+    --primary-gradient: linear-gradient(135deg, #22D3EE 0%, #0891B2 100%);
+    
+    /* Secondary Colors - Warm Pink */
+    --secondary-color: #F472B6;
+    --secondary-dark: #EC4899;
+    --secondary-light: #831843;
+    
+    /* Accent Colors */
+    --accent-green: #34D399;
+    --accent-orange: #FBBF24;
+    --accent-purple: #A78BFA;
+    
+    /* Background */
+    --white: #1F2937;
+    --gray-50: #111827;
+    --gray-100: #1F2937;
+    --gray-200: #374151;
+    --gray-300: #4B5563;
+    --gray-800: #F3F4F6;
+    --gray-900: #FFFFFF;
+    
+    background: linear-gradient(135deg, #111827 0%, #1F2937 100%);
+}
+
+/* ========================================
+   CUSTOM THEME APPLICATION
+   ======================================== */
+
+/* Apply theme to body and main elements */
+body.theme-ocean,
+body.theme-forest,
+body.theme-sunrise,
+body.theme-lavender,
+body.theme-healthcare,
+body.theme-embrace,
+body.theme-dark-calm {
+    transition: all 0.5s ease;
+}
+
+/* Update glow effects for different themes */
+.theme-ocean .text-3d-glow {
+    text-shadow: 
+        0 0 10px var(--primary-color),
+        0 0 20px var(--primary-color),
+        0 0 30px var(--primary-color);
+}
+
+.theme-forest .text-3d-glow {
+    text-shadow: 
+        0 0 10px var(--primary-color),
+        0 0 20px var(--primary-color),
+        0 0 30px var(--primary-color);
+}
+
+.theme-sunrise .text-3d-glow {
+    text-shadow: 
+        0 0 10px var(--primary-color),
+        0 0 20px var(--primary-color),
+        0 0 30px var(--primary-color);
+}
+
+.theme-lavender .text-3d-glow {
+    text-shadow: 
+        0 0 10px var(--primary-color),
+        0 0 20px var(--primary-color),
+        0 0 30px var(--primary-color);
+}
+
+.theme-healthcare .text-3d-glow {
+    text-shadow: 
+        0 0 10px var(--primary-color),
+        0 0 20px var(--primary-color),
+        0 0 30px var(--primary-color);
+}
+
+.theme-embrace .text-3d-glow {
+    text-shadow: 
+        0 0 10px var(--primary-color),
+        0 0 20px var(--primary-color),
+        0 0 30px var(--primary-color);
+}
+
+/* Update activity indicators for community section */
+.theme-ocean .card-3d-indicator { background: var(--accent-green) !important; }
+.theme-forest .card-3d-indicator { background: var(--accent-orange) !important; }
+.theme-sunrise .card-3d-indicator { background: var(--accent-purple) !important; }
+.theme-lavender .card-3d-indicator { background: var(--accent-green) !important; }
+.theme-healthcare .card-3d-indicator { background: var(--secondary-color) !important; }
+.theme-embrace .card-3d-indicator { background: var(--accent-green) !important; }
+
+/* Theme-specific background patterns */
+.theme-ocean .bg-3d::before {
+    background: 
+        radial-gradient(circle at 25% 25%, rgba(45,212,191,0.1) 0%, transparent 50%),
+        radial-gradient(circle at 75% 75%, rgba(251,113,133,0.1) 0%, transparent 50%),
+        radial-gradient(circle at 75% 25%, rgba(52,211,153,0.1) 0%, transparent 50%);
+}
+
+.theme-forest .bg-3d::before {
+    background: 
+        radial-gradient(circle at 25% 25%, rgba(5,150,105,0.1) 0%, transparent 50%),
+        radial-gradient(circle at 75% 75%, rgba(245,158,11,0.1) 0%, transparent 50%),
+        radial-gradient(circle at 75% 25%, rgba(16,185,129,0.1) 0%, transparent 50%);
+}
+
+.theme-sunrise .bg-3d::before {
+    background: 
+        radial-gradient(circle at 25% 25%, rgba(249,115,22,0.1) 0%, transparent 50%),
+        radial-gradient(circle at 75% 75%, rgba(236,72,153,0.1) 0%, transparent 50%),
+        radial-gradient(circle at 75% 25%, rgba(168,85,247,0.1) 0%, transparent 50%);
+}
+
+.theme-lavender .bg-3d::before {
+    background: 
+        radial-gradient(circle at 25% 25%, rgba(139,92,246,0.1) 0%, transparent 50%),
+        radial-gradient(circle at 75% 75%, rgba(59,130,246,0.1) 0%, transparent 50%),
+        radial-gradient(circle at 75% 25%, rgba(6,214,160,0.1) 0%, transparent 50%);
+}
+
+.theme-healthcare .bg-3d::before {
+    background: 
+        radial-gradient(circle at 25% 25%, rgba(14,165,233,0.1) 0%, transparent 50%),
+        radial-gradient(circle at 75% 75%, rgba(16,185,129,0.1) 0%, transparent 50%),
+        radial-gradient(circle at 75% 25%, rgba(34,197,94,0.1) 0%, transparent 50%);
+}
+
+.theme-embrace .bg-3d::before {
+    background: 
+        radial-gradient(circle at 25% 25%, rgba(251,113,133,0.1) 0%, transparent 50%),
+        radial-gradient(circle at 75% 75%, rgba(251,191,36,0.1) 0%, transparent 50%),
+        radial-gradient(circle at 75% 25%, rgba(52,211,153,0.1) 0%, transparent 50%);
+}
