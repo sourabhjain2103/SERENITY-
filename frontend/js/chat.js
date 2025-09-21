@@ -319,7 +319,7 @@ You don't have to go through this alone. Would you like me to help you connect w
 // Initialize chat when DOM is ready
 document.addEventListener('DOMContentLoaded', function() {
     if (document.getElementById('chatMessages')) {
-        new ChatBot();
+        window.chatBot = new ChatBot();
     }
 });
 

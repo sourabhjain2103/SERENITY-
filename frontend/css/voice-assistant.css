@@ -1,0 +1,521 @@
+/* Voice Assistant Styles for Mental Health Platform */
+
+/* =========================
+   Voice Controls Container
+   ========================= */
+.voice-controls {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    margin-left: 8px;
+    animation: fadeInUp 0.6s ease-out;
+}
+
+.voice-controls button {
+    width: 44px;
+    height: 44px;
+    border: none;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+    position: relative;
+    overflow: hidden;
+}
+
+.voice-controls button:hover {
+    transform: translateY(-2px) scale(1.05);
+    box-shadow: 0 8px 25px rgba(102, 126, 234, 0.6);
+}
+
+.voice-controls button:active {
+    transform: translateY(0) scale(0.95);
+}
+
+/* Voice Button States */
+.voice-btn.active {
+    background: linear-gradient(135deg, #ff6b6b 0%, #ee5a24 100%);
+    box-shadow: 0 4px 20px rgba(255, 107, 107, 0.5);
+    animation: pulse 2s infinite;
+}
+
+.voice-btn.listening {
+    background: linear-gradient(135deg, #ff6b6b 0%, #ee5a24 100%);
+}
+
+.voice-btn.processing {
+    background: linear-gradient(135deg, #feca57 0%, #ff9ff3 100%);
+}
+
+/* Speak Button States */
+.speak-btn.active {
+    background: linear-gradient(135deg, #48cae4 0%, #0077b6 100%);
+    box-shadow: 0 4px 20px rgba(72, 202, 228, 0.5);
+}
+
+/* Voice Settings Button */
+.voice-settings-btn {
+    background: linear-gradient(135deg, #a8e6cf 0%, #7fcdcd 100%);
+}
+
+.voice-settings-btn:hover {
+    box-shadow: 0 8px 25px rgba(168, 230, 207, 0.6);
+}
+
+/* =========================
+   Listening Indicator
+   ========================= */
+.listening-indicator {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(0, 0, 0, 0.9);
+    backdrop-filter: blur(10px);
+    padding: 30px 40px;
+    border-radius: 20px;
+    color: white;
+    text-align: center;
+    z-index: 10000;
+    display: none;
+    min-width: 300px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.listening-indicator span {
+    display: block;
+    font-size: 18px;
+    font-weight: 500;
+    margin-bottom: 20px;
+    color: #667eea;
+}
+
+/* Listening Animation */
+.listening-animation {
+    display: flex;
+    justify-content: center;
+    gap: 4px;
+    margin-bottom: 20px;
+}
+
+.listening-dot {
+    width: 12px;
+    height: 12px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    border-radius: 50%;
+    animation: listeningPulse 1.4s ease-in-out infinite;
+}
+
+.listening-dot:nth-child(1) {
+    animation-delay: -0.32s;
+}
+
+.listening-dot:nth-child(2) {
+    animation-delay: -0.16s;
+}
+
+@keyframes listeningPulse {
+    0%, 80%, 100% {
+        transform: scale(0.8);
+        opacity: 0.5;
+    }
+    40% {
+        transform: scale(1.2);
+        opacity: 1;
+    }
+}
+
+/* Transcript Preview */
+.transcript-preview {
+    max-width: 280px;
+    min-height: 40px;
+    padding: 12px 16px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    font-size: 14px;
+    line-height: 1.4;
+    margin-top: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    transition: all 0.3s ease;
+}
+
+.transcript-preview.interim {
+    color: rgba(255, 255, 255, 0.7);
+    font-style: italic;
+}
+
+.transcript-preview.final {
+    color: white;
+    background: rgba(102, 126, 234, 0.2);
+    border-color: rgba(102, 126, 234, 0.4);
+}
+
+/* =========================
+   Voice Settings Panel
+   ========================= */
+.voice-settings-panel {
+    max-width: 500px;
+    padding: 30px;
+}
+
+.voice-settings-panel h3 {
+    color: #333;
+    margin-bottom: 25px;
+    font-size: 24px;
+    text-align: center;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.setting-group {
+    margin-bottom: 25px;
+}
+
+.setting-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+    color: #555;
+}
+
+.setting-group select,
+.setting-group input[type="range"] {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #e1e5e9;
+    border-radius: 10px;
+    font-size: 14px;
+    transition: all 0.3s ease;
+    background: white;
+}
+
+.setting-group select:focus,
+.setting-group input[type="range"]:focus {
+    border-color: #667eea;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+/* Range Slider Styling */
+.slider {
+    -webkit-appearance: none;
+    height: 6px;
+    background: linear-gradient(90deg, #e1e5e9, #667eea);
+    border-radius: 5px;
+    outline: none;
+    padding: 0;
+}
+
+.slider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 20px;
+    height: 20px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    border-radius: 50%;
+    cursor: pointer;
+    box-shadow: 0 2px 10px rgba(102, 126, 234, 0.4);
+    transition: all 0.2s ease;
+}
+
+.slider::-webkit-slider-thumb:hover {
+    transform: scale(1.2);
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.6);
+}
+
+.slider::-moz-range-thumb {
+    width: 20px;
+    height: 20px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    border-radius: 50%;
+    cursor: pointer;
+    border: none;
+    box-shadow: 0 2px 10px rgba(102, 126, 234, 0.4);
+}
+
+/* Checkbox Styling */
+.setting-group input[type="checkbox"] {
+    width: auto;
+    margin-right: 10px;
+    transform: scale(1.2);
+    accent-color: #667eea;
+}
+
+.setting-group label:has(input[type="checkbox"]) {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    padding: 10px;
+    border-radius: 8px;
+    transition: background-color 0.2s ease;
+}
+
+.setting-group label:has(input[type="checkbox"]):hover {
+    background-color: rgba(102, 126, 234, 0.05);
+}
+
+/* Settings Actions */
+.settings-actions {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #e1e5e9;
+}
+
+.settings-actions button {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 25px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    min-width: 120px;
+}
+
+#testVoice {
+    background: linear-gradient(135deg, #a8e6cf, #7fcdcd);
+    color: #333;
+}
+
+#testVoice:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(168, 230, 207, 0.4);
+}
+
+#saveSettings {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+}
+
+#saveSettings:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(102, 126, 234, 0.4);
+}
+
+/* =========================
+   Voice Unsupported Message
+   ========================= */
+.voice-unsupported {
+    text-align: center;
+    padding: 30px;
+    max-width: 400px;
+}
+
+.voice-unsupported h3 {
+    color: #f39c12;
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+.voice-unsupported h3 i {
+    margin-right: 10px;
+}
+
+.voice-unsupported p {
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.voice-unsupported ul {
+    text-align: left;
+    color: #555;
+    margin: 20px 0;
+}
+
+.voice-unsupported li {
+    margin-bottom: 8px;
+    padding-left: 10px;
+    position: relative;
+}
+
+.voice-unsupported li::before {
+    content: "•";
+    color: #667eea;
+    position: absolute;
+    left: 0;
+    font-weight: bold;
+}
+
+/* =========================
+   Animations and Effects
+   ========================= */
+@keyframes pulse {
+    0% {
+        box-shadow: 0 4px 20px rgba(255, 107, 107, 0.5);
+    }
+    50% {
+        box-shadow: 0 4px 30px rgba(255, 107, 107, 0.8);
+    }
+    100% {
+        box-shadow: 0 4px 20px rgba(255, 107, 107, 0.5);
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Ripple Effect for Buttons */
+.voice-controls button::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 50%;
+    transition: width 0.6s, height 0.6s;
+    transform: translate(-50%, -50%);
+}
+
+.voice-controls button:active::before {
+    width: 60px;
+    height: 60px;
+}
+
+/* =========================
+   Responsive Design
+   ========================= */
+@media (max-width: 768px) {
+    .listening-indicator {
+        min-width: 280px;
+        padding: 25px 30px;
+    }
+    
+    .voice-controls {
+        gap: 6px;
+    }
+    
+    .voice-controls button {
+        width: 40px;
+        height: 40px;
+        font-size: 14px;
+    }
+    
+    .voice-settings-panel {
+        padding: 20px;
+        max-width: none;
+    }
+    
+    .settings-actions {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .settings-actions button {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .listening-indicator {
+        min-width: 260px;
+        padding: 20px 25px;
+    }
+    
+    .transcript-preview {
+        max-width: 220px;
+        font-size: 13px;
+    }
+    
+    .voice-controls button {
+        width: 36px;
+        height: 36px;
+        font-size: 13px;
+    }
+}
+
+/* =========================
+   Accessibility Enhancements
+   ========================= */
+@media (prefers-reduced-motion: reduce) {
+    .listening-dot,
+    .voice-controls button,
+    .pulse {
+        animation: none !important;
+    }
+    
+    .voice-controls button:hover {
+        transform: none;
+    }
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+    .voice-controls button {
+        border: 2px solid currentColor;
+    }
+    
+    .listening-indicator {
+        border: 2px solid white;
+    }
+    
+    .transcript-preview {
+        border: 2px solid currentColor;
+    }
+}
+
+/* Focus indicators for keyboard navigation */
+.voice-controls button:focus-visible {
+    outline: 3px solid #667eea;
+    outline-offset: 2px;
+}
+
+.slider:focus-visible {
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.5);
+}
+
+/* Voice activity indicator in chat */
+.chat-input-container.voice-active {
+    background: linear-gradient(135deg, rgba(102, 126, 234, 0.1), rgba(118, 75, 162, 0.1));
+    border: 2px solid rgba(102, 126, 234, 0.3);
+    border-radius: 15px;
+    transition: all 0.3s ease;
+}
+
+/* Integration with existing 3D effects */
+.voice-controls .btn-3d {
+    transform-style: preserve-3d;
+}
+
+.voice-controls .hover-3d-scale:hover {
+    transform: translateY(-2px) scale(1.05) rotateX(5deg);
+}
+
+/* Voice status in chat header */
+.voice-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 12px;
+    color: #667eea;
+    margin-left: 10px;
+}
+
+.voice-status.active {
+    color: #ff6b6b;
+}
+
+.voice-status i {
+    font-size: 10px;
+}

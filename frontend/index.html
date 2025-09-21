@@ -8,6 +8,7 @@
     <link rel="stylesheet" href="css/components.css">
     <link rel="stylesheet" href="css/3d-effects.css">
     <link rel="stylesheet" href="css/color-themes.css">
+    <link rel="stylesheet" href="css/voice-assistant.css">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
 </head>
 <body>
@@ -24,6 +25,7 @@
                 <li><a href="#appointments" class="nav-link nav-item-3d">Book Appointment</a></li>
                 <li><a href="#community" class="nav-link nav-item-3d">Peer Support</a></li>
                 <li><a href="#screening" class="nav-link nav-item-3d">Mental Health Check</a></li>
+                <li><a href="#face-analysis" class="nav-link nav-item-3d">Emotion Analysis</a></li>
             </ul>
             <div class="nav-toggle">
                 <span class="bar"></span>
@@ -271,6 +273,116 @@
                 </div>
             </div>
         </section>
+
+        <!-- Face Analysis Section -->
+        <section id="face-analysis" class="face-analysis-section scene-3d bg-3d">
+            <h2 class="text-3d">AI-Powered Emotion Analysis</h2>
+            <div class="face-analysis-container">
+                <div class="face-analysis-intro card-3d hover-3d-scale">
+                    <div class="privacy-banner">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>100% Privacy Protected - All processing happens on your device</span>
+                    </div>
+                    <p>Use advanced facial emotion recognition to gain insights into your emotional well-being. This feature uses AI to analyze facial expressions and provide personalized mental health recommendations.</p>
+                    <div class="feature-highlights">
+                        <div class="highlight-item">
+                            <i class="fas fa-eye"></i>
+                            <span>Real-time emotion detection</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-brain"></i>
+                            <span>Mental health insights</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-lock"></i>
+                            <span>Complete privacy protection</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="face-detection-container card-3d">
+                    <div class="face-detection-controls">
+                        <button id="toggleFaceDetection" class="btn primary btn-3d hover-3d-lift">
+                            <i class="fas fa-video"></i> Start Face Analysis
+                        </button>
+                        <button id="clearFaceHistory" class="btn secondary btn-3d hover-3d-scale">
+                            <i class="fas fa-trash-alt"></i> Clear History
+                        </button>
+                        <button id="exportFaceData" class="btn secondary btn-3d hover-3d-scale">
+                            <i class="fas fa-download"></i> Export Data
+                        </button>
+                    </div>
+
+                    <div class="face-detection-status inactive" id="faceDetectionStatus">
+                        <i class="fas fa-video-slash"></i>
+                        <span>Face analysis is not active. Click "Start Face Analysis" to begin.</span>
+                    </div>
+
+                    <div class="face-analysis-content">
+                        <div class="current-analysis">
+                            <div class="mood-indicator neutral" id="moodIndicator">
+                                <div class="mood-icon">😐</div>
+                                <div class="mood-text">No analysis active</div>
+                                <div class="mood-confidence">Start analysis to see results</div>
+                            </div>
+                            
+                            <div class="current-emotions" id="currentEmotions">
+                                <h3>Current Emotions</h3>
+                                <p class="no-data">Start face analysis to see real-time emotion detection</p>
+                            </div>
+                        </div>
+
+                        <div class="face-analysis-recommendations" id="faceAnalysisRecommendations">
+                            <h3>Personalized Recommendations</h3>
+                            <div class="recommendation-item general">
+                                <div class="recommendation-icon">🌱</div>
+                                <div class="recommendation-content">
+                                    <h4>Mental Wellness</h4>
+                                    <p>Start face analysis to receive personalized mental health recommendations based on your emotional expressions.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="face-analysis-info card-3d hover-3d-lift">
+                        <h3>How It Works</h3>
+                        <div class="info-steps">
+                            <div class="step-item">
+                                <div class="step-number">1</div>
+                                <div class="step-content">
+                                    <h4>Camera Access</h4>
+                                    <p>Grant permission to use your camera for emotion analysis</p>
+                                </div>
+                            </div>
+                            <div class="step-item">
+                                <div class="step-number">2</div>
+                                <div class="step-content">
+                                    <h4>AI Analysis</h4>
+                                    <p>Advanced AI analyzes facial expressions in real-time</p>
+                                </div>
+                            </div>
+                            <div class="step-item">
+                                <div class="step-number">3</div>
+                                <div class="step-content">
+                                    <h4>Insights & Support</h4>
+                                    <p>Receive personalized mental health recommendations</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="privacy-info">
+                            <h4><i class="fas fa-shield-alt"></i> Privacy Protection</h4>
+                            <ul>
+                                <li>All processing happens locally on your device</li>
+                                <li>No facial images are stored or transmitted</li>
+                                <li>Only anonymous emotional data is analyzed</li>
+                                <li>You can clear all data at any time</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
     </main>
 
     <!-- Emergency Floating Action Button -->
@@ -296,8 +408,10 @@
     <!-- Scripts -->
     <script src="js/main.js"></script>
     <script src="js/chat.js"></script>
+    <script src="js/voice-assistant.js"></script>
     <script src="js/appointments.js"></script>
     <script src="js/screening.js"></script>
+    <script src="js/face-detection.js"></script>
     <script src="js/3d-interactions.js"></script>
     <script src="js/theme-switcher.js"></script>
 </body>

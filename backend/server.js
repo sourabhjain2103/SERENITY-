@@ -12,6 +12,8 @@ const screeningRoutes = require('./api/screening');
 const resourceRoutes = require('./api/resources');
 const forumRoutes = require('./api/forum');
 const adminRoutes = require('./api/admin');
+const voiceRoutes = require('./api/voice');
+const faceDetectionRoutes = require('./api/face-detection');
 
 const app = express();
 const PORT = process.env.PORT || 3000;
@@ -56,6 +58,8 @@ app.use('/api/screening', screeningRoutes);
 app.use('/api/resources', resourceRoutes);
 app.use('/api/forum', forumRoutes);
 app.use('/api/admin', adminRoutes);
+app.use('/api/voice', voiceRoutes);
+app.use('/api/face-detection', faceDetectionRoutes);
 
 // Health check endpoint
 app.get('/api/health', (req, res) => {
